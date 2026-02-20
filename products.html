@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="EN">
+<head>
+    <meta charset="UTF-8">
+    <title>Products</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://www.w3schools.com/w3css/5/w3.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <header class="py-4 bg-primary text-white text-center">
+        <div class="container">
+            <h1 class="display-4">Local Commotion</h1>
+            <p class="lead">Connecting Community, Vendors, and Creativity</p>
+        </div>
+    </header>
+
+    <nav class="navbar navbar-expand-lg navbar-dark bg-secondary">
+        <div class="container">
+            <a class="navbar-brand" href="#">Local Commotion</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navMenu">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link active" href="#">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#">Products</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#">Events</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#">Join</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#">Calendar</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#">Spotlights</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+
+<main>
+    <div class="shirts w3-card-4 w3-padding w3-margin">
+    <img id="shirtImage" class="productImg" src="images/shirt1.png" alt="Shirt" style="width:100%">
+
+    <div class="w3-container">
+        <h3>Local Commotion Shirt</h3>
+        <p>Comfortable cotton tees with bold Local Commotion spirit. Multiple colors and sizes to suit your style!</p>
+        <p><strong>$22.00</strong></p>
+        <!-- Size Dropdown -->
+        <div class="w3-dropdown-click w3-margin-top">
+            <button onclick="toggleSizeDropdown()" class="w3-button w3-pale-red w3-round-large">
+                Choose Size
+            </button>
+            <div id="sizeDropdown" class="w3-dropdown-content w3-bar-block w3-border w3-light-grey">
+                <a href="#" class="w3-bar-item w3-button">Small (S)</a>
+                <a href="#" class="w3-bar-item w3-button">Medium (M)</a>
+                <a href="#" class="w3-bar-item w3-button">Large (L)</a>
+            </div>
+        </div>
+
+        <!-- Color Dropdown -->
+        <div class="w3-dropdown-click w3-margin-top">
+            <button onclick="toggleColorDropdown()" class="w3-button w3-pale-red w3-round-large">
+                Choose Color
+            </button>
+            <div id="colorDropdown" class="w3-dropdown-content w3-bar-block w3-border w3-light-grey">
+                <a href="#" class="w3-bar-item w3-button" onclick="changeShirtImage('red')">Grey</a>
+                <a href="#" class="w3-bar-item w3-button" onclick="changeShirtImage('blue')">Blue</a>
+                <a href="#" class="w3-bar-item w3-button" onclick="changeShirtImage('green')">Navy</a>
+                <a href="#" class="w3-bar-item w3-button" onclick="changeShirtImage('black')">Black</a>
+            </div> <!-- Color Dropdown div-->
+        </div> <!-- button div -->
+    </div> <!-- container div -->
+</div> <!-- shirt div -->
+    <div class="hat w3-card-4 w3-padding w3-margin">
+        <img class="productImg" src="images/hat.png" alt="Hat">
+        <div class="w3-container">
+            <h3>Local Commotion Hat</h3>
+            <p>Top off your look with this classic cap - comfortable, adjustable, and stitched with community pride</p>
+            <p><strong>$18.00</strong></p>
+            <div class="w3-dropdown-click">
+                <button onclick="toggleHatDropdown()" class="w3-button w3-pale-red w3-round-large w3-margin-top">
+                    Choose Size
+                </button>
+                <div id="hatDropdown" class="w3-dropdown-content w3-bar-block w3-border w3-light-grey">
+                    <a href="#" class="w3-bar-item w3-button">Small (S)</a>
+                    <a href="#" class="w3-bar-item w3-button">Medium (M)</a>
+                    <a href="#" class="w3-bar-item w3-button">Large (L)</a>
+                </div> <!-- stickerdropdown div -->
+            </div> <!-- dropdown button div -->
+        </div> <!--Hat container div -->
+    </div> <!-- Hat div -->
+    <div class="stickers w3-card-4 w3-padding w3-margin">
+        <img class="productImg" src="images/stickers.png" alt="stickers">
+        <div class="w3-container">
+            <h5>Sticker Pack</h5>
+            <p>Show your local love with these vibrant, weatherproof stickers - perfect for laptops, bottles, and gear!</p>
+            <p><strong>$4.99</strong></p>
+            <div class="w3-dropdown-click">
+                <button onclick="toggleDropdown()" class="w3-button w3-pale-red w3-round-large w3-margin-top">
+                    Choose Pack Size
+                </button>
+                <div id="stickerDropdown" class="w3-dropdown-content w3-bar-block w3-border w3-light-grey">
+                    <a href="#" class="w3-bar-item w3-button">3-Pack</a>
+                    <a href="#" class="w3-bar-item w3-button">6-Pack</a>
+                    <a href="#" class="w3-bar-item w3-button">12-Pack</a>
+                </div> <!-- stickerDropdown div -->
+            </div> <!-- dropdown button div -->
+        </div> <!-- sticker contianer div -->
+    </div> <!-- sticker div-->
+    <div class="tumbler w3-card-4 w3-padding w3-margin">
+    <img class="productImg" src="images/cup.png" alt="Tumbler Cup">
+    <div class="w3-container">
+        <h3>Local Commotion Tumbler</h3>
+        <p>Keep your drinks hot or cold while repping your community! Durable, stylish, and eco-friendly.</p>
+        <p><strong>$16.00</strong></p>
+    </div>
+</div>
+
+
+
+</main>
+    <footer class="bg-secondary text-white text-center py-3">
+        <div class="container">
+            <small>&copy; 2025 Perry Chamber of Commerce • <a href="#" class="text-white">Follow us</a></small>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+    function toggleDropdown() {
+        var dropdown = document.getElementById("stickerDropdown");
+        dropdown.classList.toggle("w3-show");
+    }
+</script>
+<script>
+function toggleHatDropdown() {
+    var dropdown = document.getElementById("hatDropdown");
+    dropdown.classList.toggle("w3-show");
+}
+</script>
+<script>
+function toggleSizeDropdown() {
+    document.getElementById("sizeDropdown").classList.toggle("w3-show");
+}
+
+function toggleColorDropdown() {
+    document.getElementById("colorDropdown").classList.toggle("w3-show");
+}
+
+function changeShirtImage(color) {
+    const imageMap = {
+        red: "images/shirt1.png",
+        blue: "images/shirt2.jpg",
+        green: "images/shirt3.png",
+        black: "images/shirt4.png"
+    };
+    document.getElementById("shirtImage").src = imageMap[color];
+}
+</script>
+
+</body>
+</html>

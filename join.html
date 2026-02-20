@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!--Maleeka Verser - Final Project WebForm-->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Local Commotion - Perry Chamber of Commerce</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <header class="py-4 bg-primary text-white text-center">
+        <div class="container">
+            <h1 class="display-4">Local Commotion</h1>
+            <p class="lead">Connecting Community, Vendors, and Creativity</p>
+        </div>
+    </header>
+
+    <nav class="navbar navbar-expand-lg navbar-dark bg-secondary">
+        <div class="container">
+            <a class="navbar-brand" href="#">Local Commotion</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navMenu">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#">Products</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#">Events</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="#">Join</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#">Calendar</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#">Spotlights</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <main class="container-fluid py-5">
+        <section class="mb-5 text-center">
+            <h2>Welcome to Local Commotion</h2>
+            <p class="lead">A monthly event series celebrating local vendors, artists, food, and community engagement in downtown Perry.</p>
+        </section>
+		
+		<section class="row g-4 justify-content-center">
+			<div class="col-md-4">
+				<div class="card h-100 shadow-sm border-0 bg-lavender text-dark">
+					<div class="card-body">
+						<h3 class="card-title">Join the Community</h3>
+						<p class="lead">Complete the form below and join the Perry family!</p>
+			
+						<form action="index.html">
+							<div class="row g-4">
+								<div class="col-lg-4">
+									<input type="text" class="form-control" placeholder="First Name" name="fname">
+								</div>
+								<div class="col-lg-4">
+									<input type="text" class="form-control" placeholder="Last Name" name="lname">
+								</div>
+							</div>
+							
+							<div class="mb-4 mt-4">
+								<input type="text" class="form-control" placeholder="Phone Number" pattern="[0-9]{3}-[0-9]{3}-[0-9]{4}">
+							</div>
+							
+							<div class="mb-4">
+								<input type="email" class="form-control" placeholder="Email">
+							</div>
+							
+							<div class="container mt-4">
+								<label id="availability">Availability:</label>
+								<div class="form-check">
+									<input type="checkbox" class="form-check-input" id="day1" name="day1" value="Monday">
+									<label class="form-check-label" for="day1">Monday</label>
+								</div>
+								<div class="form-check">
+									<input type="checkbox" id="day2" name="day2" value="Tuesday">
+									<label class="form-check-label" for="day2">Tuesday</label>
+								</div>
+								<div class="form-check">
+									<input type="checkbox" id="day3" name="day3" value="Wednesday">
+									<label class="form-check-label" for="day3">Wednesday</label>
+								</div>
+								<div class="form-check">
+									<input type="checkbox" id="day4" name="day4" value="Thursday">
+									<label class="form-check-label" for="day4">Thursday</label>
+								</div>
+								<div class="form-check">
+									<input type="checkbox" id="day5" name="day5" value="Friday">
+									<label class="form-check-label" for="day5">Friday</label>
+								</div>
+								<div class="form-check">
+									<input type="checkbox" id="day6" name="day6" value="Saturday">
+									<label class="form-check-label" for="day6">Saturday</label>
+								</div>
+								<div class="form-check">
+									<input type="checkbox" id="day7" name="day7" value="Sunday">
+									<label class="form-check-label" for="day7">Sunday</label>
+								</div>
+							</div>
+							
+							<div class="container mt-4">
+								<label id="participation">What would you like to participate in?:</label>
+								<div class="form-check">
+									<input type="radio" id="food" name="participation" value="Food">
+									<label for="food">Food</label>
+								</div>
+								<div class="form-check">
+									<input type="radio" name="participation" value="Retail">
+									<label id="retail">Retail</label>
+								</div>
+								<div class="form-check">
+									<input type="radio" id="crafts" name="participation" value="Crafts">
+									<label for="crafts">Crafts</label>
+								</div>
+								<div class="form-check">
+									<input type="radio" id="performing" name="participation" value="Performing">
+									<label for="performing">Performing</label>
+								</div>
+								<div class="form-check">
+									<input type="radio" id="other" name="participation" value="Other">
+									<label for="other">Other</label>
+								</div>
+								<div class="mb-4 mt-4">
+									<label for="comment">If other, please explain:</label>
+									<textarea class="form-control" rows="4" id="comment" name="text"></textarea>
+								</div>
+							</div>
+							
+							<div class="form check mb-4">
+								<label class="form-check-label">
+									<input class="form-check-input" type="checkbox" name= "consent"> I understand that my provided information will be used for Local Commotion festivities only, and give my consent to be contacted.
+								</label>
+							</div>
+							<button type="submit" class="btn btn-outline-dark bg-rose">Join the Community!</button>
+						</form>
+					</div>
+				</div>
+			</div>
+		</section>
+	</main>
+		
+	<footer class="bg-secondary text-white text-center py-3">
+        <div class="container">
+            <small>&copy; 2025 Perry Chamber of Commerce • <a href="#" class="text-white">Follow us</a></small>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

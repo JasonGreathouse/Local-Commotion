@@ -1,0 +1,90 @@
+final project notes:
+
+*Website*
+-6 pages total, (home + 5 content)
+=index
+=web form
+=display goods
+=event schedules
+=
+
+-Uses HTML, frameworks, css NO INLINE STYLE
+=Color scheme, typography, logo, header, navigation, and footer should all match
+
+-Multi-cloumn design on at least one page
+-Responsive design techniques throughout
+-1 ordered list and 1 unordered list
+-Table with header
+-Images from previous events
+-Social media links
+
+-Web accessibility checks!
+-Validator checks!
+
+
+*Report*
+-Explain site structure and inclued flowchart
+-Storyboard
+-Color Scheme
+-WAVE accessibility results
+-WebFX readability results
+-PageSpeed Insights results?
+-Documentation of usability testing
+=At least 5 participants with a breif description
+=Your enhancements based on feedback
+
+-"Next steps" for the site
+
+*Presentation*
+-Recorded presentation as the teams "pitch" to the company owner
+-Inlcude demonstration of the website
+-Elements from your documentation (site structure, flowchart, color scheme, accessibility/readability results, usability results, etc.)
+-Project tracker
+-All team members included and roles
+-Roughly 10 minutes
+
+*Individual Reflection*
+-Approximately one page, Arial or Calibri, size 12, 1.5 line spacing
+-Reflection on the challenges faced during the project and learning opportunities
+
+
+*Project Tracker Form*
+
+Script:
+
+Hey Im Jason Greathouse and Ill be going over our:
+Wireframe and Flowchart for the website
+as well as our products page and local spotlights page
+
+First up is the wireframe, this was the general idea behind the home page;
+it includes the mulitple navigation routes as well and simple headers and footers.
+All of our other pages stayed align with the same headers, footers, and color scheme.
+
+Next is the flowchart which had some of our general thoughts on what each content page would cover.
+Here we have the home page, and the 5 content pages which each have some additional
+bullet points for things we knew needed to  be involved in each content page.
+For example, on the web form page, we knew we would need fields for contact information like:
+Name
+Phone #
+Email
+and participation details.
+The flowchart really helped the team have an idea of what each content page would focus on before
+we started creating them.
+
+Moving on to the products page, as I mentioned we have the same headers, footers, and navigation bar along with the color scheme.
+The products page focuses on the merchandise  being sold for promoting the "Local Commotion".
+It includes:
+multiple styles and colors of shirts,
+hats,
+sticker packs,
+and even a tumbler cup.
+All of the products provide the same color scheme and promote the brand.
+We could also build this out  later to include partner's products, promotional sales, and featured items.
+
+Lastly, we have the local spotlights page, which is a great place to promote the partners, businesses, and
+artists that are involved in the "Local Commotion". The brand is all about promoting local businesses and building
+community, and the local spotlights page is a great place to get a feel for that. The bigger the "Local Commotion" gets,
+the more this page will grow and could provide social media links and store links to provide direct access to our
+sponsors and partners goods and services.
+
+Alright, thats all I have for you, thanks for listening and Ill hand it off to our next presenter.
